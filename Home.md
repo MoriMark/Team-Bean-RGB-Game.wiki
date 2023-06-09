@@ -1,12 +1,12 @@
 # Üdv az RGB Wikijén!
-- [Használati eset diagram](Használati eset diagram)
+- [Használati_eset_diagram](Használati_eset_diagram)
 
-- [Osztály diagram](Osztály diagram)
+- [Osztály_diagram](Osztály_diagram)
 
-- [Felhasználói felület terv](Felhasználói felület terv)
+- [Felhasználói_felület_terv](Felhasználói_felület_terv)
 
-- [Felhasználói történet](Felhasználói történet)
+- [Felhasználói_történet](Felhasználói_történet)
 
-- [Megvalósíthatósági- és követelmény elemzés, feltárás](Megvalósíthatósági és követelmény elemzés, feltárás)
+- [Megvalósíthatósági_és_követelmény_elemzés,_feltárás](Megvalósíthatósági_és_követelmény_elemzés,_feltárás)
 
 - [Scrum](scrum)
